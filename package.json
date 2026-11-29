@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "react-native-web": "^0.20.0",
     "@expo/vector-icons": "^14.1.0",
     "expo": "~53.0.0",
     "expo-constants": "~17.1.6",
