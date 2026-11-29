@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "KINO.duo",
+    "slug": "kinoduo",
+    "scheme": "kinoduo",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": ["expo-router", "expo-video"],
+    "experiments": { "typedRoutes": true },
+    "web": { "bundler": "metro" }
+  }
+}
