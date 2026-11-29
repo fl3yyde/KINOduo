@@ -5,7 +5,7 @@ import { io, Socket } from "socket.io-client";
 import { useVideoPlayer, VideoView } from "expo-video";
 import { parseVideoUrl, ParsedVideo } from "../video";
 
-const SERVER = process.env.EXPO_PUBLIC_SERVER_URL || "http://localhost:3001";
+const SERVER = process.env.EXPO_PUBLIC_SERVER_URL || "https://kinoduo.onrender.com";
 const IFrame = "iframe" as any;
 
 export default function Room() {
